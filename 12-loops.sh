@@ -27,7 +27,7 @@ for package in $@
 do  
     echo "$TIME_STAMP [INFO] Installing $package"
     dnf list installed $package &>> $LOGS_FILE
-    if [ $? -eq 0 ]; then
+    if [ $? -ne 0 ]; then
         dnf install $package -y &>> $LOGS_FILE
         VALIDATE  "Installing $package" $?
     else
