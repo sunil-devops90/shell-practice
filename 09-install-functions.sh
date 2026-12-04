@@ -22,7 +22,7 @@ if [ $? -eq 0 ]; then
     echo "mysql is already installed ... SKIPPING"
 else
     echo "installing mysql...!"
-    dnf install mysqll -y
+    dnf install mysql -y
     validate mysql $?
 fi
 
@@ -32,6 +32,6 @@ if [ $? -eq 0 ]; then
     echo "nginx is already installed ... SKIPPING"
 else
     echo"installing nginx...!"
-    dnf install nginx -y
+    dnf install nginxl -y
     validate nginx $?
 fi  
