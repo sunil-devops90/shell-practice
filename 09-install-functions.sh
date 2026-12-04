@@ -8,7 +8,7 @@ if [ $USERID -ne 0 ]; then
 fi
 
 validate(){
-    if [ $2 -ne 0 ] then
+    if [ $2 -ne 0 ]; then
         echo "installing  $1 is failed..."
         exit 2
     else
@@ -28,7 +28,7 @@ fi
 
 dnf list installed nginx
 
-if [ $? -eq 0 ];
+if [ $? -eq 0 ]; then
     echo "nginx is already installed ... SKIPPING"
 else
     echo"installing nginx...!"
