@@ -32,6 +32,6 @@ if [ $? -eq 0 ]; then
     echo "nginx is already installed ... SKIPPING"
 else
     echo"installing nginx...!"
-    dnf install nginxl -y
+    dnf install nginx -y
     validate nginx $?
 fi  
