@@ -9,7 +9,7 @@ fi
 
 dnf list installed mysql
 
-if [ $? -eq 0 ];
+if [ $? -eq 0 ]; then
     echo "mysql is already installed"
 else
     echo "installing mysql...!"
