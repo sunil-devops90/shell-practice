@@ -12,15 +12,15 @@ dnf list installed mysql
 if [ $? -eq 0 ];
     echo "mysql is already installed"
 else
-    echo"installing mysql...!"
+    echo "installing mysql...!"
     dnf install mysqll -y
 fi
 
-dnf list installed nginx
+# dnf list installed nginx
 
-if [ $? -eq 0 ];
-    echo "nginx is already installed"
-else
-    echo"installing nginx...!"
-    dnf install nginx -y
-fi  
+# if [ $? -eq 0 ];
+#     echo "nginx is already installed"
+# else
+#     echo"installing nginx...!"
+#     dnf install nginx -y
+# fi  
