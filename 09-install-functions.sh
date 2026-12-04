@@ -13,8 +13,7 @@ validate(){
         exit 2
     else
         echo "installing $1 is success..."
-
-}
+  }
 
 dnf list installed mysql
 
